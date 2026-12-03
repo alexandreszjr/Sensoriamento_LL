@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.8"
+      "Version": "10.0.6"
     },
-    "CreationDate": "2026-12-03T14:10:57-03:00"
+    "CreationDate": "2026-12-03T16:53:32-03:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -27,7 +27,7 @@
       "PadToPad": 0.2,
       "PadToTrack": 0.2,
       "TrackToTrack": 0.2,
-      "MinLineWidth": 0.4,
+      "MinLineWidth": 0.3,
       "TrackToRegion": 0.25,
       "RegionToRegion": 0.25
     }
